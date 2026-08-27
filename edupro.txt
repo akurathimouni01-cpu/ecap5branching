@@ -1,0 +1,4 @@
+Educational purpose project 
+dev1 - frontend 
+dev2 - Backend 
+dev3 - Database
